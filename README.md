@@ -198,4 +198,8 @@
 
 [The endless art gallery (Makarov’s version 47 - With each subsequent iteration, the pixels scatter) | Babylon.js Playground](https://playground.babylonjs.com/#682VTG)
 
+Разделим на триплеты RGB картинки случайным образом, и будем случайным образом совмещать эти зелённые, красные, синии части картинок как мозаику между собой посмотрим что получится.
+
+[The endless art gallery (Makarov’s version 48 - RGB triplets random combined) | Babylon.js Playground](https://playground.babylonjs.com/#TDVWOG)
+
 Может у кого-то есть какие-то ещё идеи пишите в дискуссии...
