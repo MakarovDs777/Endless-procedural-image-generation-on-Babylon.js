@@ -202,7 +202,7 @@
 
 [The endless art gallery (Makarov’s version 48 - RGB triplets random combined) | Babylon.js Playground](https://playground.babylonjs.com/#TDVWOG)
 
-Случайное наложение картинок в друг друга Base64 версия.
+Случайное наложение картинок в друг друга в случайном процентном соотношение Base64 версия.
 
 [The endless art gallery (Makarov’s version 49 - Random overlay of images within images Base64 images version) | Babylon.js Playground](https://playground.babylonjs.com/#KMFT3R)
 
