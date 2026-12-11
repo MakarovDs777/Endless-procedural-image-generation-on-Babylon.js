@@ -204,6 +204,6 @@
 
 Случайное наложение картинок в друг друга в случайном процентном соотношение Base64 версия.
 
-[The endless art gallery (Makarov’s version 49 - Random overlay of images within images Base64 images version) | Babylon.js Playground](https://playground.babylonjs.com/#KMFT3R)
+[The endless art gallery (Makarov’s version 49 - Random overlay of images within images Base64 images version) | Babylon.js Playground](https://playground.babylonjs.com/#KMFT3R#1)
 
 Может у кого-то есть какие-то ещё идеи пишите в дискуссии...
