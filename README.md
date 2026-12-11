@@ -206,4 +206,8 @@
 
 [The endless art gallery (Makarov’s version 49 - Random overlay of images within images Base64 images version) | Babylon.js Playground](https://playground.babylonjs.com/#KMFT3R#1)
 
+Совместим предыдущую версию и 38.
+
+[The endless art gallery (Makarov’s version 50 - The previous version + cut horizontal moving strips) | Babylon.js Playground](https://playground.babylonjs.com/#JBS7JR)
+
 Может у кого-то есть какие-то ещё идеи пишите в дискуссии...
